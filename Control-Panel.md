@@ -88,37 +88,39 @@ BITMAP #633
 MODULEBACKGROUND
 19. CPLCommandModule::CommandModule ><br>
 TASKBUTTON
-20. CommandModule ><br>
-MENUGLYPH
+20. CPLCommandModule::CommandModule ><br>
+TASKBUTTON
 21. CommandModule ><br>
+MENUGLYPH
+22. CommandModule ><br>
 SPLITBUTTONLEFT
-22. Shell32.dll.mun ><br>
+23. Shell32.dll.mun ><br>
 ICON #62998
-23. CommandModule ><br>
+24. CommandModule ><br>
 SPLITBUTTONRIGHT
-24. Shell32.dll.mun ><br>
+25. Shell32.dll.mun ><br>
 ICON #24
-25. ItemsView ><br>
-Common Properties
-26. Header ><br>
+26. ItemsView ><br>
 Common Properties
 27. Header ><br>
+Common Properties
+28. Header ><br>
 HEADERITEM
-28. Sysmetrics ><br>
+29. Sysmetrics ><br>
 BTNTEXT
-29. Header ><br>
-HEADERSORTARROW
 30. Header ><br>
+HEADERSORTARROW
+31. Header ><br>
 HEADERDROPDOWN
-31. ListView ><br>
+32. ListView ><br>
 COLUMNDETAIL
-32. PreviewPane ><br>
-TITLE
 33. PreviewPane ><br>
-LABEL
+TITLE
 34. PreviewPane ><br>
-VALUE
+LABEL
 35. PreviewPane ><br>
+VALUE
+36. PreviewPane ><br>
 PREVIEWBACKGROUND
 </td>
 <td>
