@@ -168,11 +168,11 @@ PUSHBUTTON
 <tr>
 <td>
 
-42. ControlPanelStyle ><br>
+41. ControlPanelStyle ><br>
 BODYTITLE
-43. Explorer::ListView ><br>
+42. Explorer::ListView ><br>
 LISTITEM
-44. ItemsView::ListView ><br>
+43. ItemsView::ListView ><br>
 GROUPHEADER
 </td>
 <td>
